@@ -1,0 +1,8 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    KimaiPlugin\JiraExportBundle\Export\JiraExporter:
+        tags:
+            - { name: 'App\Export\TimesheetExportInterface' }

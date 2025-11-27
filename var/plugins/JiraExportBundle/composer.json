@@ -1,0 +1,27 @@
+{
+    "name": "kimai/jira-export-bundle",
+    "description": "Export timesheet data to Jira worklog format",
+    "type": "kimai-plugin",
+    "license": "MIT",
+    "version": "1.0.0",
+    "homepage": "https://github.com/kimai/kimai",
+    "keywords": [
+        "kimai",
+        "kimai-plugin",
+        "jira",
+        "export",
+        "timesheet"
+    ],
+    "autoload": {
+        "psr-4": {
+            "KimaiPlugin\\JiraExportBundle\\": ""
+        }
+    },
+    "extra": {
+        "kimai": {
+            "name": "Jira Export",
+            "require": 24400,
+            "version": "1.0.0"
+        }
+    }
+}

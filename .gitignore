@@ -27,6 +27,7 @@
 /var/sessions/*
 /var/packages/*
 /var/plugins*
+!/var/plugins/JiraExportBundle/
 /var/plugins/*/*.disabled
 
 ###> symfony/framework-bundle ###
