@@ -6,3 +6,7 @@ services:
     KimaiPlugin\JiraExportBundle\Export\JiraExporter:
         tags:
             - { name: 'App\Export\TimesheetExportInterface' }
+
+    KimaiPlugin\JiraExportBundle\EventSubscriber\UserPreferenceSubscriber:
+        tags:
+            - { name: 'kernel.event_subscriber' }
